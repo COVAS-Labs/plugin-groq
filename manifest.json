@@ -1,0 +1,9 @@
+{
+    "guid": "43a2a263-b899-40f6-b06d-560dfdfd8cc6",
+    "name": "COVAS:NEXT Groq Plugin",
+    "version": "0.1.0",
+    "author": "Thyast",
+    "repository": "https://github.com/Thyast/cn-plugin-groq",
+    "description": "Groq LLM (GPT-OSS, Qwen), Whisper speech-to-text and Orpheus text-to-speech for COVAS:NEXT",
+    "entrypoint": "cn-plugin-groq.py"
+}
